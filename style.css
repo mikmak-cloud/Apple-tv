@@ -1,0 +1,448 @@
+* {
+  box-sizing: border-box;
+  text-decoration: none;
+}
+html,
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: black;
+  height: 50px;
+  padding: 10px 35px;
+}
+
+.logo {
+  font-size: 15px;
+  color: #d4d2d2;
+}
+
+.navbar-3 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d4d2d2;
+  padding: 3px;
+  border-radius: 4px;
+}
+
+.search-field {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  color: white;
+}
+
+
+.navbar-items {
+  display: flex;
+}
+
+.nav-2 {
+  gap: 30px;
+}
+
+.nav-2 a {
+  color: white;
+}
+
+.nav-2 a:nth-child(2) {
+  color: #b3b1b1;
+}
+
+.nav-2 a:nth-child(2):hover {
+  color: white;
+}
+
+.signin-btn {
+  display: flex;
+  background-color: #1474b4;
+  padding: 4px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.signin-btn button {
+  background-color: transparent;
+  border: none;
+  color: white;
+}
+
+.hero {
+  position: relative;
+  font-size: 40px;
+  color: white;
+}
+
+video {
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 40px;
+}
+
+.upper-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.Trailers {
+  margin: 10px 30px;
+  font-weight: bold;
+}
+
+.Trailer-video {
+  width: 300px;
+  height: 150px;
+  border-radius: 10px;
+  margin: 20px 30px;
+}
+
+.Bonus-Section {
+  display: flex;
+  justify-content: space-around;
+
+}
+
+.GT {
+  margin: 0px 30px;
+}
+
+.Action-2 {
+  font-size: small;
+  color: #b3b1b1;
+  margin: 0px 30px;
+}
+
+.Bonus-content {
+  
+  font-weight: bold;
+}
+
+.Related {
+  margin: 10px 30px;
+  font-weight: bold;
+}
+
+.Related-Container {
+  display: flex;
+}
+
+.How-to-Watch {
+  margin: 10px 30px;
+  font-weight: bold;
+}
+
+.How-to-watch-img {
+  margin: 10px 30px;
+  font-weight: bold;
+}
+
+.AFT {
+  margin: 20px 8px;
+  background-color: #EEEDE7;
+  padding: 10px;
+  border-radius: 8px;
+  width: 15vw;
+  height: 8vh;
+  display: flex;
+  align-items: center;
+}
+
+.Seven-days {
+  margin: 0px 52px 30px;
+  font-size: small;
+  color: darkslategrey;
+}
+
+.cast-crew-section {
+  display: flex;
+  border: none;
+  height: 40vh;
+  margin-top: 0%;
+}
+
+.cast-crew {
+  margin: 10px 30px;
+  font-weight: bold;
+  border-top: 10px;
+}
+
+.img1 {
+  margin: 0px 0px 30px 0px;
+}
+
+.TH {
+  font-size: small;
+  margin-left: 20px;
+}
+
+.Ck {
+  font-size: small;
+  margin-left: 10px;
+  color: #b3b1b1;
+  font-weight: bold;
+}
+
+.S-G {
+  font-size: small;
+  margin-left: 10px;
+}
+
+.Ch-C {
+  font-size: small;
+  margin-left: 25px;
+  color:  #b3b1b1;
+  font-weight: bold;
+}
+
+.img3 {
+  margin-left: 30px;
+}
+
+.EL-S {
+  font-size: small;
+  margin-left: 10px;
+}
+
+.E-v {
+  font-size: small;
+  margin-left: 30px;
+  color:  #b3b1b1;
+  font-weight: bold;
+}
+
+.img4 {
+  margin-left: 30px;
+}
+
+.RobM {
+  font-size: small;
+  margin-left: 15px;
+}
+
+.Cnd {
+  font-size: small;
+  margin-left: 20px;
+  color:  #b3b1b1;
+  font-weight: bold;
+}
+
+.img5 {
+  margin-left: 30px;
+}
+
+.overlay {
+  background-color: #EEEDE7;
+  display: inline-block;
+}
+
+.About-section {
+  display: flex;
+  padding-top: 10px ;
+  margin: 0px 30px;
+}
+
+.About {
+  font-weight: bold;
+}
+
+.grey {
+  font-weight: bold;
+}
+
+.Grey-section {
+  margin-top: 30px;
+  background-color: white;
+  width: 80vh;
+  border-radius: 12px;
+  align-content: center;
+  padding: 12px;
+  height: max-content;
+  display: grid;
+}
+
+.Action {
+  margin: 0px 10px  px 10px;
+  color: #5c5c5f;
+  padding-bottom: 0px;
+}
+
+.Action-p {
+  padding-bottom: 30px;
+  margin-top: 0%;
+}
+
+.action-3 {
+  
+  z-index: 100%;
+}
+
+.Thirteen-stn {
+  background-color: white; 
+  border-radius: 12px;
+  padding: 8px;
+  margin: 30px;
+  height: max-content;
+}
+
+.Thirteen {
+  margin: 20px;
+}
+
+.subtitle-section {
+  display: flex;
+  justify-content: space-around;
+}
+
+.Inform-stn {
+  margin: 10px 30px;
+  font-size: small;
+}
+
+.information {
+  font-weight: bold;
+  gap: 20px;
+  font-size: large;
+}
+
+.Released {
+  margin-top: 10px;
+}
+.twenty {
+  color: #5c5c5f;
+}
+
+.run-time {
+  margin-top: 20px;
+}
+
+.hr-min {
+  color:  #5c5c5f;
+}
+
+.rated {
+  margin-top: 20px;
+}
+
+.PG {
+  color:  #5c5c5f;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.region {
+  margin-top: 19px;
+}
+
+.US {
+  color:  #5c5c5f;
+}
+
+.Language-stn {
+  margin-left: 40px;
+  font-size: small;
+}
+
+.Languages {
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: large;
+}
+
+.Original {
+  margin-top: 10px;
+}
+
+.Eng {
+  color:  #5c5c5f;
+}
+
+.Audio {
+  margin-top: 20px;
+}
+
+.Subtitles {
+  margin-top: 20px;
+}
+
+.cc-box {
+  display: inline-block;
+  border: 1px solid ;
+  padding: 0px 2px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  border-radius: 4px; 
+}
+
+.AD {
+  color:  #5c5c5f;
+  font-size: small;
+}
+
+.A-D {
+  display: inline-block;
+  border: 1px solid ;
+  padding: 0px 3px;
+  font-weight: bold;
+  font-size: smaller;
+  font-family: Arial, sans-serif;
+  border-radius: 4px; 
+}
+
+.Access-stn {
+  margin-left: 97px;
+  font-size: small;
+  color: #5c5c5f;
+}
+
+.Accessibility {
+  font-weight: bold;
+  margin-top: 10px;
+  font-size: large;
+  color: black;
+}
+
+.USEM {
+  margin-left: 55%;
+  margin-top: 15px;
+}
+
+.E-M {
+  color: #5c5c5f;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  justify-content: space-between;
+  margin-left: 30px;
+  font-size: small;
+}
+
+.footer-text {
+  color: #5c5c5f;
+}
+
